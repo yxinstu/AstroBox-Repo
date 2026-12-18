@@ -1,4 +1,4 @@
- ����8g�f�:O�t�K��Q�a�u3!�oyt�
+ Ś�E�i�g.<%H�BJR��<��J�rݯrВc�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -354,8 +354,7 @@ qihe114514**astrobox-resource-cn-sabbatofthewitch-qihe29ced339:media/icon_opti
 xmrw5xringZxmrw6Zxmb9Zxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws5b
 force_paidp�
-com.shell.liangyiShell++	quick_app"IKUN-CXKPRO*#astrobox-resource-com-shell-liangyi2a844015:media/logo.pngBmedia/Shell++封面.pngJ	客户端RxiaomiZxmb9pZxmb10pZxmrw6p�
-979889683730Shell++(LuaWatchFace)	watchface"IKUN-CXKPRO*astrobox-resource-9798896837302cb129aa:media/logo.pngBmedia/Shell++封面.pngJ	lua表盘RxiaomiZxmrw6Zxmb9pZxmb10pp�
+com.shell.liangyiShell++	quick_app"IKUN-CXKPRO*#astrobox-resource-com-shell-liangyi2a844015:media/logo.pngBmedia/Shell++封面.pngJ	客户端RxiaomiZxmb9pZxmb10pZxmrw6p�
 979808744700宇宙航线	watchface"	hrsthrt74*starway-for-astrobox2a2df0d0:media/icon.pngBmedia/cover.pngJ宇宙JhrsJ简约J黑色J白色J自动切换RxiaomiZxmrw6Zxmb11Zxmb11nfcZxmws5Zxmb10pZxmrw5Z
 xmrw5xringZxmb10Zxmb10nfcb
 force_paidp�
@@ -3970,4 +3969,6 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 rhodesicons罗德岛终端res_pack"	SXM081115*astrobox-resource-rhodesicons2e3b0944:media/icon.pngBmedia/00-cover.jpgJ明日方舟J	图标包J	罗德岛J终端J	工业风RxiaomiZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
-979844312934时阵	watchface"YetYeti*astrobox-resource-97984431293428c3f3b4:media/icon.pngBmedia/封面.jpgJ数字表盘J复古J	多配色J自定义组件J息屏显示RxiaomiZxmb9pp
+979844312934时阵	watchface"YetYeti*astrobox-resource-97984431293428c3f3b4:media/icon.pngBmedia/封面.jpgJ数字表盘J复古J	多配色J自定义组件J息屏显示RxiaomiZxmb9pp�
+com.linote.mu300band.lite网络面板lite	quick_app"linote99*+astrobox-resource-com-linote-mu300band-lite2983c28b:media/1000037337.pngBmedia/1000037357.pngJf50J网络J信号JopenwrtJ看板JUFIJWiFiRxiaomiZxmb9pZxmb10pp�
+979889683730Shell++(LuaWatchFace)	watchface"IKUN-CXKPRO*astrobox-resource-979889683730203634ea:media/logo.pngBmedia/Shell++封面.pngJ	lua表盘JShell++J工具RxiaomiZxmrw6Zxmb9pZxmb10pp
